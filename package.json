@@ -23,7 +23,6 @@
         "compile": "rollup -c",
         "declarations": "tsc --emitDeclarationOnly",
         "lint": "eslint --ext .js,.ts ./src ./tests",
-	"prepare": "npm run build",
         "use:ablyReadme": "move-cli 'README.md' 'base.README.md' && move-cli '.github/README.md' 'README.md'",
         "use:baseReadme": "move-cli 'README.md' '.github/README.md' && move-cli 'base.README.md' 'README.md'",
         "prepublishOnly": "run-s build use:ablyReadme",
